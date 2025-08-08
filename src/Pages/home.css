@@ -1,0 +1,114 @@
+.home-container {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.overlay-blur {
+  background: rgba(8, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+  min-height: 100vh;
+  width: 100%;
+  padding-top: 100px;
+  padding-bottom: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.fairy-overlay {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.fairy {
+  position: absolute;
+  width: 100px;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.9;
+}
+
+.fairy-left {
+  left: 5%;
+  top: 20%;
+}
+
+.fairy-right {
+  right: 5%;
+  bottom: 20%;
+  animation-delay: 3s;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.home-content {
+  text-align: center;
+  color: rgb(209, 198, 34);
+  z-index: 2;
+}
+
+.home-content h1 {
+  font-size: 3rem;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 8px #616708;
+}
+
+.home-content p {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  color: #aeb767;
+}
+
+.home-buttons {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.login-btn, .register-btn {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 16px;
+  color: white;
+  cursor: pointer;
+  background: linear-gradient(135deg, #22931c, #b388ff);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.3);
+}
+
+.login-btn:hover, .register-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 24px rgba(255, 255, 255, 0.5);
+}
+
+.guide-paragraph {
+  max-width: 600px;
+  margin: 15px auto;
+  padding: 12px 18px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  backdrop-filter: blur(5px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  font-size: 14px;
+  line-height: 1.5;
+  color: #fff;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  font-family: 'Poppins', sans-serif;
+}
+

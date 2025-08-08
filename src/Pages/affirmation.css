@@ -1,0 +1,83 @@
+.affirmation-page {
+  background: url('../assets/bg.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  color: #fff;
+  text-align: center;
+  padding: 2rem;
+}
+
+.category-buttons button {
+  margin: 0.5rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background-color: #fff;
+  color: #333;
+  font-weight: bold;
+}
+
+.category-buttons .active {
+  background-color: #4caf50;
+  color: white;
+}
+
+.search-box {
+  margin-top: 1rem;
+  padding: 0.5rem;
+  width: 60%;
+  border-radius: 6px;
+  border: none;
+}
+
+.affirmation-list {
+  list-style: none;
+  padding: 1rem;
+}
+
+.affirmation-item {
+  background: rgba(255, 255, 255, 0.2);
+  margin: 0.5rem auto;
+  padding: 1rem;
+  border-radius: 10px;
+  width: 80%;
+  backdrop-filter: blur(5px);
+}
+
+.no-results {
+  color: #ffeb3b;
+  font-style: italic;
+}
+
+.video-section {
+  margin-top: 40px;
+  padding: 0 20px;
+}
+
+.video-section h3 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.video-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.video-card {
+  width: 320px;
+  background: #f5f5f5;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.video-title {
+  margin-top: 10px;
+  font-weight: bold;
+  text-align: center;
+  font-size: 14px;
+}

@@ -1,0 +1,42 @@
+.plant-card {
+  border-radius: 16px;
+  padding: 20px;
+  margin: 12px;
+  width: 200px;
+  text-align: center;
+  background-color: #fffaf0; /* warm soft background */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, box-shadow 0.3s ease;
+  animation: floatCard 4s ease-in-out infinite;
+}
+
+.plant-card:hover {
+  transform: translateY(-6px) scale(1.05);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.2);
+}
+
+.plant-card h4 {
+  margin: 0;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+.plant-card p {
+  font-style: italic;
+  margin: 8px 0;
+}
+
+.plant-card small {
+  display: block;
+  margin-top: 8px;
+  color: #666;
+}
+
+@keyframes floatCard {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
